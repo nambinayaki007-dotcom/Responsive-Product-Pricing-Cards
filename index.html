@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing Plans</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <section class="pricing-section">
+
+        <h1>Choose Your Plan</h1>
+        <p class="subtitle">
+            Simple pricing plans for everyone
+        </p>
+
+        <!-- Billing Toggle -->
+        <div class="toggle">
+            <button id="monthly" class="active"
+                aria-pressed="true">Monthly</button>
+
+            <button id="yearly"
+                aria-pressed="false">Yearly</button>
+        </div>
+
+        <!-- Pricing Cards -->
+        <div class="pricing-container">
+
+            <!-- Starter Plan -->
+            <div class="card">
+                <h2>Starter</h2>
+                <p>Perfect for beginners</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="499"
+                    data-yearly="4790">499</span></h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose">Get Started</button>
+
+                <ul>
+                    <li>✓ 1 Workspace</li>
+                    <li>✓ 3 Projects</li>
+                    <li>✓ Basic Analytics</li>
+                    <li>✓ 5 GB Storage</li>
+                    <li>✓ Email Support</li>
+                </ul>
+            </div>
+
+            <!-- Pro Plan -->
+            <div class="card popular">
+
+                <span class="badge">POPULAR</span>
+
+                <h2>Pro</h2>
+                <p>Perfect for professionals</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="999"
+                    data-yearly="9590">999</span></h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose">Choose Pro</button>
+
+                <ul>
+                    <li>✓ Unlimited Projects</li>
+                    <li>✓ Advanced Analytics</li>
+                    <li>✓ 100 GB Storage</li>
+                    <li>✓ Team Collaboration</li>
+                    <li>✓ Priority Support</li>
+                </ul>
+            </div>
+
+            <!-- Team Plan -->
+            <div class="card">
+
+                <span class="badge best">BEST VALUE</span>
+
+                <h2>Team</h2>
+                <p>Perfect for large teams</p>
+
+                <h3>₹<span class="price"
+                    data-monthly="1999"
+                    data-yearly="19190">1999</span></h3>
+
+                <p class="unit">per month</p>
+
+                <button class="choose">Contact Us</button>
+
+                <ul>
+                    <li>✓ 10 Team Members</li>
+                    <li>✓ 1 TB Storage</li>
+                    <li>✓ Team Permissions</li>
+                    <li>✓ Shared Templates</li>
+                    <li>✓ Dedicated Support</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
